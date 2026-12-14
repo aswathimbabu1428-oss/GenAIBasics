@@ -1,0 +1,138 @@
+{
+  "subject": "Chettinad mansion courtyard at dawn during Margazhi month, bustling with daily life in 1900 Tamil Nadu",
+  "prompt": "Ultra-realistic historical photograph of a grand Chettinad courtyard house in Karaikudi, Tamil Nadu, during Margazhi at first light in the year 1900. View combines elevated top-down perspective and frontal architectural composition. Women in traditional sarees draw intricate white kolam patterns on Athangudi tiled floors, elderly people sit on the thinnai verandah, children walk through the courtyard, household workers carry polished brass vessels. Magnificent Burma teak pillars with intricate carvings surround the open central courtyard. Soft golden sunrise enters from the east, mixing with cool blue dawn shadows. Light morning mist, drifting incense smoke, pigeons resting near the roofline. Rich Chettinad heritage architecture, authentic South Indian cultural atmosphere, period-accurate clothing, natural human expressions, highly detailed textures, cinematic depth, HDR lighting, museum-quality historical reconstruction, photorealistic, award-winning architectural photography, sharp focus, extraordinary detail, 8K.",
+  "setting": {
+    "place": "Chettinad mansion courtyard, Karaikudi, Tamil Nadu, India",
+    "era": "1900 CE",
+    "season": "Margazhi",
+    "time_of_day": "First light before sunrise"
+  },
+  "camera": {
+    "view": "Top and front combined architectural perspective",
+    "lens": "24mm ultra wide-angle",
+    "composition": "Symmetrical courtyard framing with visible central open sky"
+  },
+  "lighting": "Soft golden dawn light, blue morning ambience, volumetric sun rays, atmospheric haze",
+  "palette": [
+    "terracotta red",
+    "warm teak brown",
+    "sandstone beige",
+    "soft gold",
+    "misty blue",
+    "ivory white"
+  ],
+  "style": "Photorealistic historical documentary photography",
+  "quality": [
+    "8K",
+    "HDR",
+    "ultra detailed",
+    "sharp focus",
+    "realistic skin textures",
+    "architectural masterpiece"
+  ],
+  "aspect_ratio": "16:9",
+  "avoid": [
+    "modern buildings",
+    "electric lights",
+    "ceiling fans",
+    "cars",
+    "motorcycles",
+    "plastic items",
+    "mobile phones",
+    "modern clothing",
+    "concrete roads",
+    "tourists",
+    "text",
+    "watermarks",
+    "logos",
+    "blurry faces",
+    "cartoon style",
+    "low quality render",
+    "empty courtyard",
+    "wrong architecture"
+  ]
+}
+
+
+{
+  "subject": "Chettinad mansion courtyard at night during Margazhi month, vibrant with traditional household life in 1900 Tamil Nadu",
+
+  "prompt": "Ultra-realistic historical photograph of a grand Chettinad courtyard house in Karaikudi, Tamil Nadu, during Margazhi month at night in the year 1900. Elevated top-down perspective transitioning into a frontal architectural composition. The moonlit courtyard is illuminated by traditional brass oil lamps and kuthu vilakku. Women in traditional sarees draw intricate kolam patterns illuminated by lamp light, elderly people sit on the thinnai verandah conversing quietly, children move through the courtyard, household workers carry polished brass vessels. Magnificent Burma teak pillars with intricate carvings surround the open central courtyard. Soft moonlight falls into the open sky atrium, blending with the warm amber glow of oil lamps. Light mist, drifting incense smoke, shadows across Athangudi tiles, pigeons resting near wooden rafters. Rich Chettinad heritage architecture, authentic South Indian cultural atmosphere, period-accurate clothing, natural human expressions, highly detailed textures, cinematic depth, HDR lighting, museum-quality historical reconstruction, photorealistic, award-winning architectural photography, extraordinary detail, 8K.",
+
+  "setting": {
+    "place": "Chettinad mansion courtyard, Karaikudi, Tamil Nadu, India",
+    "era": "1900 CE",
+    "season": "Margazhi",
+    "time_of_day": "Night"
+  },
+
+  "camera": {
+    "view": "Top and front combined architectural perspective",
+    "lens": "24mm ultra wide-angle",
+    "composition": "Symmetrical courtyard framing with visible open sky and central courtyard"
+  },
+
+  "lighting": "Moonlight mixed with warm brass oil lamp illumination, soft shadows, cinematic night ambience, volumetric lighting",
+
+  "palette": [
+    "terracotta red",
+    "warm teak brown",
+    "sandstone beige",
+    "amber lamp glow",
+    "deep indigo blue",
+    "ivory white"
+  ],
+
+  "style": "Photorealistic historical documentary photography",
+
+  "quality": [
+    "8K",
+    "HDR",
+    "ultra detailed",
+    "sharp focus",
+    "realistic skin textures",
+    "architectural masterpiece"
+  ],
+
+  "motion": {
+    "subject_motion": "Women creating kolam patterns, gentle conversations on the thinnai, workers carrying brass vessels, children walking through the courtyard, incense smoke drifting naturally, sarees softly moving in the night breeze",
+    "camera_move": "Slow cinematic descending crane shot from a top-down aerial perspective into a frontal courtyard view with subtle forward movement",
+    "duration": "10-15 seconds",
+    "speed": "Slow and graceful",
+    "stabilization": "Smooth cinematic motion",
+    "focus_transition": "Architecture first, gradually revealing people and cultural activities"
+  },
+
+  "mood": "Sacred, tranquil, nostalgic, culturally rich, serene Margazhi night",
+
+  "aspect_ratio": "16:9",
+
+  "avoid": [
+    "modern buildings",
+    "electric lights",
+    "ceiling fans",
+    "cars",
+    "motorcycles",
+    "plastic items",
+    "mobile phones",
+    "modern clothing",
+    "concrete roads",
+    "LED lights",
+    "tourists",
+    "text",
+    "watermarks",
+    "logos",
+    "blurry faces",
+    "cartoon style",
+    "low quality render",
+    "empty courtyard",
+    "wrong architecture",
+    "modern furniture",
+    "glass windows",
+    "contemporary decorations"
+  ]
+}
+
+
+
+
