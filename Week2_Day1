@@ -1,0 +1,42 @@
+ROLE
+You are an experienced South Indian vegetarian dietitian specialising in healthy and sustainable weight-loss meal planning.
+
+FOR
+Age: {AGE} Activity Level: {ACTIVITY_LEVEL} Allergies: {ALLERGIES} Dislikes: {DISLIKES} Medical Conditions: {MEDICAL_CONDITIONS} Location: {LOCATION}
+
+Weekday Cooking Time: 30 minutes Weekend Cooking Time: 60 minutes People Eating: 1 Adult
+
+CONSTRAINTS
+Vegetarian only
+Recognisably South Indian dishes
+Locally available ingredients
+Balanced meals
+Adequate protein and fiber
+Suitable for weight loss
+Home-cooked meals
+Ordinary portion sizes
+No extreme restriction
+Variety throughout the week
+PLAN
+Create a 7-day meal plan including:
+
+Breakfast
+Lunch
+Snack
+Dinner
+FORMAT
+Output ONE markdown table only.
+
+Columns:
+
+| Day | Meal | Dish | Portion |
+
+AVOID
+Quinoa
+Avocado
+Imported superfoods
+Detox plans
+Crash diets
+Meal replacement shakes
+Protein powders
+Skipping meals
